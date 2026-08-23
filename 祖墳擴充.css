@@ -27,9 +27,9 @@
 
 .mobileOfferingTray{display:none}
 @media(max-width:520px){
-  .mobileOfferingTray{position:absolute;z-index:9;left:12px;right:12px;bottom:82px;display:flex;gap:7px;padding:8px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;border:1px solid #79d7ad42;border-radius:17px;background:#071311d9;box-shadow:0 10px 28px #0008;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+  .mobileOfferingTray{position:absolute;z-index:9;left:12px;right:12px;bottom:82px;display:flex;gap:7px;padding:8px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;border:1px solid #79d7ad42;border-radius:17px;background:#071311d9;box-shadow:0 10px 28px #0008;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);touch-action:pan-x}
   .mobileOfferingTray::-webkit-scrollbar{display:none}
-  .mobileQuickOffering{flex:0 0 auto;min-height:42px;padding:7px 11px;border:1px solid #ffffff17;border-radius:12px;background:#ffffff09;color:#eafff7;white-space:nowrap;scroll-snap-align:start}
+  .mobileQuickOffering{flex:0 0 auto;min-height:42px;padding:7px 11px;border:1px solid #ffffff17;border-radius:12px;background:#ffffff09;color:#eafff7;white-space:nowrap;scroll-snap-align:start;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
   .mobileQuickOffering:active{transform:scale(.96);background:#79d7ad22}
   .mobileQuickOffering i{margin-right:4px;font-style:normal}
 }
